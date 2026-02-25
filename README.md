@@ -1,7 +1,7 @@
 # 📦 Exercício – Código de Má Qualidade vs Código de Qualidade
 
 ## 👤 Aluno
-**Nome:** [Seu Nome Aqui]
+**Nome:** Lucas Miranda Soares
 
 ## 🐍 Linguagem Escolhida
 **Python 3.10+**
@@ -89,3 +89,4 @@ pytest bom_test.py -v
 | 08 | Eficiência | Busca de duplicatas em lista |
 | 09 | Escalabilidade | Armazenamento de produtos |
 | 10 | Segurança | Autenticação de usuário |
+
